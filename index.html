@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merport Bistro - Taste of Freeport's Heartbeat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('http://static.photos/food/1200x630/42');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .menu-item:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body class="bg-amber-50">
+    <!-- Navigation -->
+    <nav class="bg-amber-800 text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold flex items-center">
+                <i data-feather="coffee" class="mr-2"></i>
+                Merport Bistro
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-amber-200 transition">Home</a>
+                <a href="#menu" class="hover:text-amber-200 transition">Menu</a>
+                <a href="#about" class="hover:text-amber-200 transition">About</a>
+                <a href="#contact" class="hover:text-amber-200 transition">Contact</a>
+            </div>
+            <button class="md:hidden focus:outline-none" id="menu-toggle">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-amber-700 px-4 py-2" id="mobile-menu">
+            <a href="#home" class="block py-2 hover:text-amber-200 transition">Home</a>
+            <a href="#menu" class="block py-2 hover:text-amber-200 transition">Menu</a>
+            <a href="#about" class="block py-2 hover:text-amber-200 transition">About</a>
+            <a href="#contact" class="block py-2 hover:text-amber-200 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero min-h-screen flex items-center justify-center text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">A Taste of Freeport's Heartbeat</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">Experience the vibrant spirit of Grand Bahama through our island-inspired cuisine</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#menu" class="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-full font-bold transition">View Menu</a>
+                <a href="#contact" class="bg-white hover:bg-gray-100 text-amber-800 px-8 py-3 rounded-full font-bold transition">Reserve a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-amber-800">Our Island Flavors</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Breakfast -->
+                <div class="bg-amber-50 rounded-lg overflow-hidden shadow-md menu-item transition duration-300">
+                    <img src="http://static.photos/food/640x360/101" alt="Breakfast" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4 text-amber-800">Breakfast</h3>
+                        <ul class="space-y-3">
+                            <li class="flex justify-between">
+                                <span>Bahamian Stew Fish</span>
+                                <span class="font-bold">$12</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Johnny Cake & Eggs</span>
+                                <span class="font-bold">$9</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Tropical Fruit Platter</span>
+                                <span class="font-bold">$8</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Lunch -->
+                <div class="bg-amber-50 rounded-lg overflow-hidden shadow-md menu-item transition duration-300">
+                    <img src="http://static.photos/food/640x360/102" alt="Lunch" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4 text-amber-800">Lunch</h3>
+                        <ul class="space-y-3">
+                            <li class="flex justify-between">
+                                <span>Conch Salad</span>
+                                <span class="font-bold">$15</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Peas 'n Rice with Chicken</span>
+                                <span class="font-bold">$14</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Grilled Lobster</span>
+                                <span class="font-bold">$22</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Dinner -->
+                <div class="bg-amber-50 rounded-lg overflow-hidden shadow-md menu-item transition duration-300">
+                    <img src="http://static.photos/food/640x360/103" alt="Dinner" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-4 text-amber-800">Dinner</h3>
+                        <ul class="space-y-3">
+                            <li class="flex justify-between">
+                                <span>Bahamian Rock Lobster</span>
+                                <span class="font-bold">$28</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Seafood Platter</span>
+                                <span class="font-bold">$32</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span>Guava Duff Dessert</span>
+                                <span class="font-bold">$8</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contact" class="inline-block bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-full font-bold transition">Order</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
